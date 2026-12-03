@@ -1,103 +1,142 @@
-# Sources — The World in One Day, Thursday 3 December 2026 (v2 research)
+# Sources — The World in One Day, Thursday 3 December 2026 (v3 research)
 
-Every story in `stories.md` happened, or was first reported, on **Thursday 3 December
-2026** in some time zone, and was verified before the research cut-off of
-**3 December 2026, 16:30 WIB (09:30 UTC)**. Each entry below gives the claim as
-printed, then the source and the date evidence. Stories that looked like 3 December
-news but were dated 1–2 December were checked and left out; the rejected list is at
-the end. **55 stories total** (33 kept from v1, 22 new).
+Every story in `stories-v3.md` happened, or was first reported, on **Thursday
+3 December 2026** in some time zone. Research cut-off: **3 December 2026, 16:30 WIB
+(09:30 UTC)** — same as v2 — except two post-cut-off verifications noted explicitly
+below (India Rajya Sabha result, announced ~16:16 WIB; Kim Keon Hee verdict, Thursday
+morning Seoul time, both verified by Lane B v3 via web search on 3 Dec 18:46 WIB).
+**32 stories total** (30 kept from v2's 55 + 2 new: November +2°C, Kim Keon Hee).
+25 v2 stories were dropped for the v3 cut; they are listed under "Dropped from v2".
+v2 files were NOT modified.
 
-## Lead
+## What changed vs v2
 
-**KYIV HIT AS WAR WIDENS — 25 killed across Ukraine; German embassy hit; NATO warns the war could spread.**
-Russian overnight drone/missile strikes killed at least 24–25 people across Ukraine
-(10 in Kyiv, 6 at a Kharkiv bus stop, the rest in Zaporizhzhia and Poltava), damaged the
-German embassy and Kyiv's National Opera, and continued into Thursday morning (3 killed
-in an Obolon shopping centre; 9 hurt in Kharkiv overnight; Russia said it hit 2 cargo
-vessels near Odesa). At the NATO foreign ministers' meeting in Brussels, US Secretary
-of State Marco Rubio warned the war could "metastasise" to other countries.
-Sources: Reuters, "Russia hits Ukraine's Kharkiv, cargo vessels near Odesa", 2026-12-03
-05:34 UTC (opened and verified); Reuters via Devdiscourse, 03-12-2026 01:58 IST; BBC
-live, 3 Dec 04:30; Reuters, "Rubio warns of Russia-Ukraine war spillover", 2026-12-02,
+1. **PROMOTED — November +2°C (story #2, HERO 2).** In v2 this was only in the
+   rejected list ("published by Copernicus on 2 Dec"). All three top entries
+   headline it, and the reporting record justifies promotion: Copernicus published
+   the data on Wednesday 2 Dec; the Associated Press story ran 2 Dec 18:55 ET
+   (3 Dec 01:55 EST / 13:55 WIB), and worldwide coverage — Guardian, BBC, DW,
+   TBS News, Carbon Brief, ABC Australia — is dated Thursday 3 December 2026.
+   Framing used in the image (honest, mandatory): "Copernicus data published
+   2 Dec, reported worldwide Thursday; November 2026 was the first month more
+   than 2°C above pre-industrial." It is therefore REMOVED from the "left out"
+   list below; the other left-out items stay.
+2. **ADDED — Kim Keon Hee 5 years upheld (story #13).** Taken from top entry #2's
+   title and verified by Lane B v3: South Korea's Supreme Court upheld on Thursday
+   3 Dec 2026 a five-year prison sentence for former first lady Kim Keon Hee for
+   accepting luxury gifts in exchange for political favours. Sources: Reuters,
+   SEOUL, Dec 3, 2026; Korea JoongAng Daily, published 2026-12-03T03:15:20Z and
+   2026-12-03T06:34:55Z; Xinhua, SEOUL, Dec. 3; AP, 3 Dec. The five years add to
+   a four-year sentence finalised 19 Nov, bringing the total to nine years.
+   The ruling fell on the second anniversary of Yoon Suk Yeol's martial-law
+   declaration (3 Dec 2024).
+3. **UPGRADED — India delimitation (story #14).** In v2 this was "vote due"
+   (in progress at cut-off, no outcome). The Rajya Sabha PASSED the package on
+   Thursday 3 Dec, 177–65 (242 present, no abstentions), announced ~14:46 IST
+   (16:16 WIB). Sources: The Hindu BusinessLine, 3 Des 2026; Jagran Josh, first
+   published Dec 3, 2026, 15:21 IST; Sambad English, 3 Des 2026. Status raised
+   from SCHEDULED to CONFIRMED. Lok Sabha passage (363–166) was 1 Dec — NOT
+   presented as a 3 Dec event.
+4. **No other new Dec-3 story found in top entries.** Lane B v3 checked the top
+   entries' titles and a 3 Dec news roundup: the other headline items were already
+   in v2 (Kyiv 25, Riyadh, Gaza, Huang, El Niño) or were 1–2 Dec events already
+   rejected (Buffett 1 Dec, Michael Caine 2 Dec, Bougainville 2 Dec, UN Lebanon
+   report 1 Dec, UAE–Sudan Quad 2 Dec, Epstein Files Senate passage 2 Dec).
+   Two marginal candidates were considered and NOT added: Oxford Word of the Year
+   2026 "slopaganda" (only a roundup mention, single-source, weaker than every
+   kept story) and Singapore Airlines' $936M Air India investment (business item,
+   single roundup mention, unverified against a primary source).
+
+## Sources per story (32)
+
+**1. KYIV HIT AS WAR WIDENS — 25 killed across Ukraine; German embassy hit.**
+Russian overnight drone/missile strikes killed 25 people across Ukraine (10 in
+Kyiv, 6 at a Kharkiv bus stop, the rest in Zaporizhzhia and Poltava), damaged the
+German embassy and Kyiv's National Opera. At the NATO foreign ministers' meeting
+in Brussels, US Secretary of State Marco Rubio warned the war could "metastasise"
+to other countries.
+Sources: Reuters, "Russia hits Ukraine's Kharkiv, cargo vessels near Odesa",
+2026-12-03 05:34 UTC; Reuters via Devdiscourse, 03-12-2026 01:58 IST; BBC live,
+3 Dec 04:30; Reuters, "Rubio warns of Russia-Ukraine war spillover", 2026-12-02,
 reported and analysed widely 3 Dec. Note: death toll varies 24–25 across sources;
-the image uses 25.
+the image uses 25 per the v3 brief.
 
-## War & conflict
+**2. NOVEMBER FIRST MONTH ABOVE 2°C — hottest month on record, +2.05°C. [BARU v3]**
+November 2026 averaged more than 2.05°C above pre-industrial (1850–1900 baseline),
+the first calendar month on record above 2°C, smashing the previous monthly record
+(December 2023, 1.78°C) by 0.27°C — a level many climate models did not expect for
+seven or eight more years. 15 days in November reached or exceeded 2°C, including
+12 straight days at the end of the month; 28 November peaked at 2.3°C. A single
+month above 2°C does NOT mean the Paris Agreement's long-term goal is breached.
+Sources: Copernicus Climate Change Service, preliminary ERA5 data published
+Wednesday 2 Dec; AP, "'Crazy' November record heat hit levels not expected until
+the 2030s", 2 Dec 18:55 ET = 3 Dec 01:55 EST / 13:55 WIB (NPR/WNCW, published
+December 3, 2026 at 1:55 AM EST; AAP, published 2026-12-03T02:58:10Z); The
+Guardian via Carbon Brief daily briefing, 3 Dec 2026; TBS News, 03 December 2026,
+11:10 am; DW, 3 Dec 2026; ABC News Australia, 3 Dec 2026; Carbon Brief / Zeke
+Hausfather, "first month above 2C", 3 Dec 2026.
 
-**RUSSIA HITS SHIPS OFF ODESA — 2 cargo vessels struck; arms aboard, Moscow says.**
+**3. SUMATRA FLOODS: 811 DEAD — BNPB: 811 killed, 623 missing.**
+Floods and landslides in Aceh, North Sumatra and West Sumatra have left 811 people
+dead and 623 missing, according to the latest official BNPB data on Wednesday
+(3 Dec).
+Source: Xinhua, JAKARTA, Dec. 3, 2026,
+http://chinaview.cn/20251203/b937590a85a349e3b3790d611a43b1ac/c.html
+Note: figures moved fast — 712 dead / 507 missing was reported 1 Dec; a later
+update (837 dead) is not used because its date falls outside / is unclear vs the
+cut-off.
+
+**4. RUSSIA HITS SHIPS OFF ODESA — 2 cargo vessels struck; arms aboard, Moscow says.**
 Russia said it attacked two cargo vessels near Odesa carrying arms for Ukraine.
 Source: Reuters, "Russia hits Ukraine's Kharkiv, cargo vessels near Odesa",
 2026-12-03 05:34 UTC.
 
-**GERMANY SUMMONS RUSSIAN AMBASSADOR — Berlin to summon envoy over Kyiv drone incident. [BARU]**
+**5. GERMANY SUMMONS RUSSIAN AMBASSADOR — Berlin to summon envoy over Kyiv drone incident.**
 The German foreign ministry is to summon Russia's ambassador after a drone incident
 near the German embassy in Kyiv, a spokesperson said on Thursday.
 Source: Reuters, "Germany to summon Russian ambassador after drone incident in Kyiv",
 2026-12-03, https://www.reuters.com/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/
 
-**HOUTHI DEBRIS HITS RIYADH — 4 injured; missile downed. Lahij drone kills 4 kids.**
+**6. HOUTHI DEBRIS HITS RIYADH — 4 injured; missile downed. Lahij drone kills 4 kids.**
 The Saudi-led coalition destroyed a Houthi cruise missile aimed at Riyadh on Thursday
 morning; debris fell on an office tower and injured 4 people (2 Saudis, 2 Egyptians).
 A Houthi drone strike in Lahij governorate, Yemen, killed 4 children and injured 6.
-Sources: Middle East Eye morning recap, 3 Dec 2026 11:28 +03:00 (opened and
-verified); Reuters via Duke Country / WNCY, "SINGAPORE, Dec 3".
+Sources: Middle East Eye morning recap, 3 Dec 2026 11:28 +03:00; Reuters via Duke
+Country / WNCY, "SINGAPORE, Dec 3".
 
-**TANKERS HIT BY MINES — Iran says 5 hit; LNG ship attacked off Oman.**
+**7. TANKERS HIT BY MINES — Iran claims 5 hit; LNG ship attacked off Oman.**
 Iran's Revolutionary Guard said several tankers caught fire after hitting sea mines
 near the Strait of Hormuz (5 tankers named on Tuesday, 2 more incidents overnight);
 an LNG carrier, the Glasgow, was attacked off Oman on 2 Dec. Oil rose a third day.
 Sources: Reuters via Duke Country / WNCY, "SINGAPORE, Dec 3"; Middle East Eye
 morning recap, 3 Dec 2026 11:28 +03:00. The "5 hit" figure is framed as Iran's claim.
 
-**RUSSIA LAUNCHES STARLINK RIVAL — Rassvet batch 3 in orbit. [BARU]**
-Russia on Thursday expanded its home-grown equivalent to Elon Musk's Starlink,
-putting a new group of satellites into low-Earth orbit; launched on a Soyuz from
-Plesetsk. ~30 Rassvet satellites launched so far vs 10,000+ Starlink.
-Source: Reuters, "Russia expands its answer to Elon Musk's Starlink with new satellite
-launch", 2026-12-03,
-https://www.reuters.com/business/media-telecom/russia-expands-its-answer-elon-musks-starlink-with-new-satellite-launch-2026-12-03/
-
-**FLOODS HIT 20,000 TENTS — winter rains swamp camps; hospitals flooded.**
+**8. FLOODS HIT 20,000 TENTS — winter rains swamp camps; hospitals flooded.**
 Heavy rain and wind flooded or damaged more than 20,000 displaced people's tents in
 Gaza and swamped hospital wards with muddy water; schools closed.
 Source: Reuters, "Heavy rain floods tents, hospitals in war-battered Gaza",
 published 2026-12-03T01:27:30Z. (Note: the Reuters URL slug is dated 2026-12-02 —
 a time-zone trap; the article was published 3 Dec 01:27 UTC.)
 
-**SUDAN FIGHTING DISPLACES 3,000 — Blue Nile battles; child hunger over 24%.**
-Escalating fighting in Blue Nile state displaced about 3,000 people from Geisan and
-3,500–4,000 families from villages in Baw; early nutrition screening showed acute
-malnutrition above 24% in children under five.
-Sources: Xinhua via NewKerala, published 2026-12-03T09:42:10+05:30; UN OCHA via
-GlobalsConflicts, 3 Dec 2026.
-
-**MYANMAR HIT SCHOOLS, CLINICS — 144 strikes since Jan; 143 killed. Reuters.**
+**9. MYANMAR HIT SCHOOLS, CLINICS — 144 strikes since Jan; 143 killed. Reuters.**
 A Reuters investigation published 3 Dec found at least 144 air and drone strikes on
 schools and hospitals between January and 20 November 2026, killing at least 143
 people (ACLED data review).
 Sources: Reuters via KWSN, "U MI HTA, Myanmar, Dec 3 (Reuters)"; Reuters via CRPH
 Support Group, 3 Dec 2026.
 
-**BEIRUT CLASHES DAY 2 — clashes between Hezbollah supporters and Lebanese troops continued for a second day in Beirut.**
-Sources: IANS via The Freedom Press, "Beirut, Dec 3"; Middle East Eye, 2 Dec 17:28 UTC.
+**10. SUDAN FIGHTING DISPLACES 3,000 — Blue Nile battles; child hunger over 24%.**
+Escalating fighting in Blue Nile state displaced about 3,000 people from Geisan and
+3,500–4,000 families from villages in Baw; early nutrition screening showed acute
+malnutrition above 24% in children under five.
+Sources: Xinhua via NewKerala, published 2026-12-03T09:42:10+05:30; UN OCHA via
+GlobalsConflicts, 3 Dec 2026.
 
-**DRONE HITS UN HOUSE — a drone struck a UN humanitarian guesthouse in Nyala, South Darfur, overnight 2–3 Dec; the UN's Denise Brown condemned it in a statement dated 3 Dec.**
-Sources: ReliefWeb / OCHA, statement "Nyala, 3 December 2026" (opened and verified);
-The Eastleigh Voice, 3 Dec 2026.
+**11. DRONE HITS UN HOUSE — a drone struck a UN humanitarian guesthouse in Nyala, South Darfur, overnight 2–3 Dec; the UN's Denise Brown condemned it in a statement dated 3 Dec.**
+Sources: ReliefWeb / OCHA, statement "Nyala, 3 December 2026"; The Eastleigh Voice,
+3 Dec 2026.
 
-## Politics & diplomacy
-
-**PAPUA UNREST — toll now 17 (Reuters officials: "at least 10"; AP: 17). [UPDATE]**
-Riots that began with a Papuan student demonstration in Kendari (1 Dec) spread to
-Jayapura, Nduga, Wamena and Sorong. On Thursday, the police chief, the military chief
-and the intelligence chief flew to Papua; President Prabowo ordered security restored.
-Sources: Reuters, "Death toll from Papua riots rises to 10, officials say", JAKARTA,
-Dec 3, 03:18 UTC; The Guardian / Yonhap / BBC Indonesia via One Turn day page,
-3 Dec 2026 (17 dead, incl. 6 children and 1 police officer); Informasi.com/AFU.id,
-3 Dec 2026, 13:06 WIB (local press reported 13). **Figures differ by source; use
-"at least 10 (officials via Reuters); other reports up to 17".**
-
-**KIM WRAPS UP CHINA VISIT — first state visit in 44 years ends Thursday.**
+**12. KIM WRAPS UP CHINA VISIT — first state visit in 44 years ends Thursday.**
 Kim Jong Un concluded his first state visit to Beijing (1–3 Dec) — the first state
 visit by a North Korean leader in 44 years — with two meetings with Xi Jinping and a
 stay in Tianjin on Wednesday–Thursday.
@@ -105,17 +144,37 @@ Sources: Korea JoongAng Daily, "Kim Jong-un stays in Tianjin during first state 
 to China", 2026-12-03T07:33:02Z; AFP, "Where China-North Korea ties sit after Kim's
 grand Beijing visit", 2026-12-03T00:54:59Z.
 
-**EISENKOT PATH NARROWS — Bennett balks at Arab-backed govt; deadline Sunday.**
-Naftali Bennett announced he would not back an Eisenkot minority government that
-relies on the Joint List, narrowing Gadi Eisenkot's path to ousting Benjamin
-Netanyahu after inconclusive October elections; Eisenkot has until Sunday 6 December
-to form a government.
-Sources: Reuters via BusinessWorld, "Eisenkot's path to ousting Netanyahu narrows as
-coalition ally sets new demand", December 3, 2026, 09:05; Al Jazeera, "Israel's
-Bennett rejects an Eisenkot government backed by Arab parties", 3 Dec 2026. Note:
-Bennett spoke on Wednesday night; the Reuters report is dated 3 Dec.
+**13. KIM KEON HEE: 5 YEARS UPHELD — ex-first lady's sentence final; 9 years total. [BARU v3]**
+South Korea's Supreme Court on Thursday upheld a five-year prison sentence for former
+first lady Kim Keon Hee for accepting luxury gifts — including a golden turtle,
+jewellery and a painting worth $100,000 — in exchange for political favours. The term
+adds to a four-year sentence finalised on 19 Nov, bringing the total to nine years.
+She has been in custody since August 2025 and did not attend Thursday's hearing.
+Sources: Reuters, "South Korea's Supreme Court upholds 5-year prison term for former
+first lady Kim", SEOUL, Dec 3, 2026,
+https://www.reuters.com/world/south-koreas-supreme-court-upholds-5-year-prison-term-former-first-lady-kim-2026-12-03/
+; Korea JoongAng Daily, published 2026-12-03T03:15:20Z and 2026-12-03T06:34:55Z;
+Xinhua, SEOUL, Dec. 3, 2026; AP via Ottumwa Courier, 3 Dec 2026. Verified by Lane B
+v3 via web search, 3 Dec 18:46 WIB.
 
-**DENMARK SIGNS NUCLEAR PACT WITH FRANCE — Macron extends French nuclear deterrent. [BARU]**
+**14. INDIA PASSES DELIMITATION BILL — Rajya Sabha votes 177–65; women's quota step closer. [UPDATE v3]**
+Parliament on Thursday passed the Constitution (132nd Amendment) Bill, 2026, the
+Delimitation (Second) Bill, 2026, and the Union Territories Laws (Amendment) Second
+Bill, 2026. The Rajya Sabha approved the package 177–65, with all 242 members present
+voting, well past the two-thirds mark, after over 16 hours of debate. The Lok Sabha
+had cleared it on Tuesday 1 Dec, 363–166, with one abstention. The amendment is not
+yet law: it must be ratified by at least half of the 28 state legislatures before it
+goes to the President for assent. The package links 33% reservation for women in the
+Lok Sabha and state assemblies to a fresh delimitation, raising the Lok Sabha's
+maximum strength from 550 to 850, targeted for the 2029 general election.
+Sources: The Hindu BusinessLine, 3 Dec 2026,
+https://www.thehindubusinessline.com/news/parliament-clears-delimitation-bill-rajya-sabha-passes-legislative-package/article71772740.ece
+; Jagran Josh, first published Dec 3, 2026, 15:21 IST (vote 2:46 PM IST = 16:16 WIB),
+https://www.jagranjosh.com/general-knowledge/delimitation-bill-2026-rajya-sabha-voting-parliament-session-updates-1820014396-1
+; Sambad English, 3 Des 2026; AsiaToday, 3 Des 2026. Verified by Lane B v3 via web
+search, 3 Dec 18:46 WIB.
+
+**15. DENMARK SIGNS NUCLEAR PACT WITH FRANCE — Macron extends French nuclear deterrent.**
 Danish PM Mette Frederiksen met French President Emmanuel Macron in Paris on Thursday
 to sign a declaration of intent on nuclear deterrence; France would expand its nuclear
 arsenal and strengthen its deterrent in unprecedented cooperation with European partners.
@@ -123,48 +182,21 @@ Source: Reuters, "Denmark says it will sign nuclear deterrence plan with France"
 2026-12-03,
 https://www.reuters.com/world/europe/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france-2026-12-03/
 
-**OSCE MEETS IN LUGANO — future of Europe's biggest security forum clouded. [BARU]**
-Top diplomats from Europe and North America gathered in southern Switzerland on
-Thursday for the OSCE ministerial meeting in Lugano, amid uncertainty over who will
-assume the rotating chair next year; the 57-member body is deadlocked over the war.
-Source: Reuters, "OSCE meets in Switzerland with future clouded by Ukraine war
-deadlock", 2026-12-03,
-https://www.reuters.com/world/americas/osce-meets-switzerland-with-future-clouded-by-ukraine-war-deadlock-2026-12-03/
-
-**SERBIA'S NIS SEEKS US WAIVER — Russian-owned oil firm asks for sanctions licence. [BARU]**
-Serbia's Russian-owned NIS oil company said on Thursday it has requested another waiver
-against US sanctions — a special licence from the US Treasury to continue operations
-after December 11, when a previous waiver expires.
-Source: Reuters, "Serbia's Russian-owned NIS oil firm seeks US sanctions waiver
-extension", 2026-12-03 08:50 UTC,
-https://www.reuters.com/business/energy/serbias-russian-owned-nis-oil-firm-seeks-us-sanctions-waiver-extension-2026-12-03/
-
-**MERCOSUR SUMMIT OPENS — Lula presses unity as Argentina, Uruguay go solo. [BARU]**
+**16. MERCOSUR SUMMIT OPENS — Lula presses unity as Argentina, Uruguay go solo.**
 Mercosur leaders met in Montevideo for the 69th summit (3–4 Dec). Brazil threatened
 to negotiate with Canada alone if Argentina and Uruguay pursue outside deals; Mercosur
 meat producers rejected Macron's remark that Brazilian beef is "doped".
 Sources: Folha de S.Paulo / MercoPress via One Turn day page, 3 Dec 2026,
 https://oneturn.news/day/2026-12-03/ ; Reuters background (summit runs 3–4 Dec).
 
-**INDIA DELIMITATION VOTE DUE — Rajya Sabha debated overnight; vote expected today. [BARU]**
-**IN PROGRESS at the 16:30 WIB cut-off — no outcome verified.** The Rajya Sabha debated
-the delimitation + 33% women's reservation package through the night (adjourned 02:04
-Thursday) and resumed at 11:00 IST, with voting expected around 14:00 IST (15:30 WIB).
-The Lok Sabha passed the package 363–166 on **1 December** (not 3 Dec); ratification by
-at least half the state assemblies is still required.
-Sources: Particle News live, 3 Dec 2026,
-https://particle.news/story/lok-sabha-clears-delimitation-and-womens-reservation-package-as-rajya-sabha-prepares-vote
-; Times Reading live blog, 3 Dec 2026 09:54–10:34 IST,
-https://www.timesreading.com/indian-politics/live-delimitation-bill-parliament-debate-voting-november-30-2026-7397
-
-**TRUMP WEIGHS HEGSETH SUCCESSORS — Ratcliffe, DeSantis, Sullivan in discussions. [BARU]**
+**17. TRUMP WEIGHS HEGSETH SUCCESSORS — Ratcliffe, DeSantis, Sullivan in discussions.**
 US President Donald Trump has sounded out aides about possible successors to Secretary
 of War Pete Hegseth, including CIA Director John Ratcliffe, Florida Governor Ron
 DeSantis and Alaska Senator Dan Sullivan, The Washington Post reported.
 Source: The Hindu BusinessLine, updated December 03, 2026 08:53 IST (via Washington Post),
 https://www.thehindubusinessline.com/news/world/trump-weighs-successors-for-pete-hegseth-as-us-defence-chief-amid-growing-pressure/article71771726.ece/amp/
 
-**FORT HOOD EXECUTION CLEARED — firing squad set for Saturday 5 Dec. [BARU]**
+**18. FORT HOOD EXECUTION CLEARED — firing squad set for Saturday 5 Dec.**
 A US appeals court overturned a judge's order that had paused the execution of Nidal
 Hasan. The Army said the firing squad execution will take place Saturday, Dec. 5.
 Hasan killed 13 people at Fort Hood in 2009. The ruling is likely to be appealed to
@@ -172,91 +204,51 @@ the Supreme Court; it would be the first US military execution in decades.
 Sources: France 24 / Al Jazeera / CBC News via One Turn day page, 3 Dec 2026,
 https://oneturn.news/day/2026-12-03/
 
-**SUPREME COURT WEIGHS AR-15 BANS — justices hear arguments on state bans. [BARU]**
+**19. SUPREME COURT WEIGHS AR-15 BANS — justices hear arguments on state bans.**
 The US Supreme Court heard arguments on whether states can ban AR-15-style rifles.
 The justices appeared divided; conservative justices seemed skeptical of the bans.
 Sources: BBC News / Al Jazeera / UPI via One Turn day page, 3 Dec 2026,
 https://oneturn.news/day/2026-12-03/
 
-**RESSA FACES ICC JUDGES TODAY — scheduled Thursday 10:00 The Hague. [BARU, SCHEDULED]**
-The ICC resumes hearings in the trial of former president Rodrigo Duterte on Thursday
-at 10:00 The Hague (16:00 WIB), with prosecution witness Maria Ressa answering
-questions from the judges; defence cross-examination finished on Wednesday 2 Dec.
-**No report of the outcome was available before the cut-off — frame as scheduled.**
-Sources: Abogado, December 3, 2026,
-https://abogado.com.ph/duterte-icc-trial-resumes-today-with-ressas-testimony-winding-down/
-; AsiaToday, 3 Dec 2026,
-https://asiatoday.id/read/ressa-to-face-judges-questions-as-icc-cross-examination-ends
-Note: Ressa's substantive testimony was 1–2 Dec; only the judges' session is 3 Dec.
-
-**EU INTEL CELL STARTS — the European Commission's new intelligence cell (Security College Secretariat, led by Ilkka Salmi) began work on 3 Dec in Brussels.**
-Sources: Euractiv DE via Rapporteur AM, "Good morning. It's Thursday 3 December",
-3 Dec 2026; Wisevoter, 3 Dec 2026.
-
-**INDIA-US TRADE TALKS — India and the US held trade talks in New Delhi on 3 Dec.**
-Source: Reuters, 3 Dec 2026.
-
-**SINGAPORE PM IN VIETNAM — PM Lawrence Wong made a working visit to Ho Chi Minh City on 3 Dec.**
-Sources: CNA (via PMO Singapore), Dec 3; VGP/Baochinhphu.vn, 3 Dec 2026.
-
-**DANANTARA CUTS BUMN — President Prabowo said Indonesia will cut state companies from about 1,000 to 70 by 2027 under Danantara.**
-Source: Reuters, "Indonesia's Danantara to cut state companies from 1,000 to 70 by 2027, Prabowo says", Thu 03 Dec 2026, 05:13:50 UTC.
-
-**JAPAN-CHINA PATROLS — Japan said it would stay alert after China flew combat-readiness air patrols in the East China Sea; Japan scrambled jets on Wednesday afternoon after detecting a Chinese H-6 bomber and two Y-9 intelligence aircraft.**
+**20. JAPAN-CHINA PATROLS — Japan said it would stay alert after China flew combat-readiness air patrols in the East China Sea; Japan scrambled jets on Wednesday afternoon after detecting a Chinese H-6 bomber and two Y-9 intelligence aircraft.**
 Source: Reuters, "Japan says it will stay alert after China cites 'provocations' for air patrols", TOKYO, Dec 3, 03:42:37 UTC.
 
-## Economy & markets
+**21. DANANTARA CUTS BUMN — President Prabowo said Indonesia will cut state companies from about 1,000 to 70 by 2027 under Danantara.**
+Source: Reuters, "Indonesia's Danantara to cut state companies from 1,000 to 70 by 2027, Prabowo says", Thu 03 Dec 2026, 05:13:50 UTC.
 
-**DOLLAR HITS 21-MO HIGH — Fed hike priced in; DXY 105; euro $1.08; yen at 160.**
+**22. PAPUA UNREST — at least 10 killed; police, military and intel chiefs fly in.**
+Riots that began with a Papuan student demonstration in Kendari (1 Dec) spread to
+Jayapura, Nduga, Wamena and Sorong. On Thursday, the police chief, the military chief
+and the intelligence chief flew to Papua; President Prabowo ordered security restored.
+Sources: Reuters, "Death toll from Papua riots rises to 10, officials say", JAKARTA,
+Dec 3, 03:18 UTC; The Guardian / Yonhap / BBC Indonesia via One Turn, 3 Dec 2026
+(17 dead, incl. 6 children and 1 police officer); Informasi.com/AFU.id, 3 Dec 2026,
+13:06 WIB (local press reported 13). **Figures differ by source; the image uses
+"at least 10 (officials via Reuters); other reports up to 17".**
+
+**23. DOLLAR HITS 21-MO HIGH — Fed hike priced in; DXY 105; euro $1.08; yen at 160.**
 The dollar index hit 105.09, a 21-month high, as traders priced in a Federal Reserve
 hike; the euro stood at $1.08 and the yen at 160.
 Sources: Reuters, 3 Dec 00:40 UTC (DXY 105.09, 21-month high); Reuters, "Japan, US
 finance chiefs to hold online meeting Thursday as yen slumps", TOKYO, Dec 3 (yen
 ¥160.60–160.86 in Asian trading).
 
-**BITCOIN UNDER $60,000 — BTC near $59,000; ETF outflows hit 10 days.**
-Bitcoin slipped to about $58,936–59,650, below $60,000, with spot ETF outflows for a
-tenth straight day totalling $4.18 billion.
-Source: KuCoin report, Dec 3 00:00 UTC.
-
-**OIL UP THIRD DAY — Brent crude rose a third day to about $95.40 on Gulf shipping fears.**
+**24. OIL UP THIRD DAY — Brent crude rose a third day to $95.40 on Gulf shipping fears.**
 Source: Reuters, 3 Dec 2026. **Conflicting figure:** One Turn's day summary puts Brent
-near $92. Do not mix the two figures; pick one with its source.
+near $92. The image uses $95.40 (Reuters) only; do not mix the two figures.
 
-**GOLD NEAR $3,692 — gold held near $3,692 an ounce.**
-Source: KuCoin, Dec 3 00:00 UTC.
-
-**RBI DECISION FRIDAY — the Reserve Bank of India's rate decision is due Friday 4 Dec; the expectation was reported 3 Dec.**
-Source: Reuters, 3 Dec 2026.
-
-**ARGENTINA POVERTY 43.4% — poverty rose in Q3 2026. [BARU]**
+**25. ARGENTINA POVERTY 43.4% — poverty rose in Q3 2026.**
 A UCA observatory report says poverty rose to 43.4% in the third quarter; extreme
 poverty also rose. Milei's approval topped 40% for the first time since February.
 Source: Buenos Aires Times, 3 Dec 2026 04:11 UTC (via WorldWatch briefing),
 https://worldwatch.media/en/region/latin-america
 
-**WORLD BANK CUTS PHILIPPINES GROWTH — 2026 forecast slashed to 2.5%. [BARU]**
-The World Bank slashed its 2026 Philippines growth forecast to 2.5%.
-Source: Asialogue / Philippine Star, Dec 3, 2026,
-https://Finance.asialogue.com/story/wb-slashes-2026-ph-growth-forecast-to-25/r146337003
-
-**SALESFORCE & MACY'S SLIDE — ADP: 76,000 US private jobs in November. [BARU]**
-Salesforce stock sank 10% after a disappointing forecast. Macy's fell 15% as guidance
-underwhelmed. US private employers added 76,000 jobs in November (ADP); official jobs
-data due Friday.
-Source: CNBC via One Turn day page, 3 Dec 2026, https://oneturn.news/day/2026-12-03/
-
-## Science & technology
-
-**SUPER EL NINO TO LAST TO 2027 — strongest since 1950, WMO says.**
+**26. SUPER EL NIÑO TO LAST TO 2027 — strongest since 1950, WMO says.**
 The World Meteorological Organization announced the super El Niño is the strongest
 since 1950 and will persist into 2027.
 Source: Reuters via BusinessWorld, Dec 3 16:20.
 
-**KAIST ALZHEIMER STUDY — a KAIST study linking copper to Alzheimer's was published online on 3 Dec.**
-Source: KAIST, 3 Dec 2026.
-
-**HUANG FACES SENATE TODAY — public hearing Thursday after 12 hours of closed testimony. [UPDATE]**
+**27. HUANG FACES SENATE TODAY — public hearing Thursday after 12 hours of closed testimony.**
 Nvidia chief Jensen Huang faced a public congressional hearing on Thursday after about
 12 hours of closed testimony (House committees, Wednesday 2 Dec). Lawmakers said
 Nvidia's top lawyer contradicted Huang in private; two Republican chairmen accused
@@ -267,23 +259,21 @@ https://oneturn.news/day/2026-12-03/ ; ai0.news AI digest, 3 Dec 2026,
 https://ai0.news/posts/2026-12-03-daily-digest/ ; CNN, 3 Dec 2026 (scheduled, v1).
 Note: the 12-hour grilling was Wednesday 2 Dec; the 3 Dec event is the public hearing.
 
-**CLIPPER SET FOR FLYBY — Earth pass today, 15:14 EST; Jupiter next.**
+**28. CLIPPER SET FOR FLYBY — Earth pass today, 20:14 UTC; Jupiter next.**
 NASA's Europa Clipper was scheduled for an Earth gravity-assist flyby on 3 Dec at
-15:14 EST, passing 3,140 km up on its way to Jupiter.
+20:14 UTC (15:14 EST), passing 3,140 km up on its way to Jupiter.
 Source: NASA / Europa Clipper flyby schedule, 3 Dec 15:14 EST (scheduled, not yet
-flown at the cut-off — 03:14 WIB 4 Dec).
+flown at the cut-off — 03:14 WIB 4 Dec). Frame as SCHEDULED.
 
-**VODAFONE'S €433M AFRICA BET — EU-backed connectivity for 65m customers, 5 countries. [BARU]**
-Ethiopia is among five African countries set to benefit from a €433 million investment
-package backed by the EU and European Investment Bank (EIB €350m loan + European
-Commission €83m grant) to expand digital connectivity, reaching 65m+ customers;
-~5,500 mobile sites in Ethiopia, Egypt and South Africa; fibre to 463,000 homes in
-Mozambique and Tanzania.
-Source: Addis Standard, December 3, 2026, https://addisstandard.com/brief/n-61687/
+**29. RUSSIA LAUNCHES STARLINK RIVAL — Rassvet batch 3 in orbit.**
+Russia on Thursday expanded its home-grown equivalent to Elon Musk's Starlink,
+putting a new group of satellites into low-Earth orbit; launched on a Soyuz from
+Plesetsk. ~30 Rassvet satellites launched so far vs 10,000+ Starlink.
+Source: Reuters, "Russia expands its answer to Elon Musk's Starlink with new satellite
+launch", 2026-12-03,
+https://www.reuters.com/business/media-telecom/russia-expands-its-answer-elon-musks-starlink-with-new-satellite-launch-2026-12-03/
 
-## Culture
-
-**UNESCO LISTS N. KOREA TAEKWONDO — solo North Korean listing, Thursday. [BARU]**
+**30. UNESCO LISTS N. KOREA TAEKWONDO — solo North Korean listing, Thursday.**
 North Korea's taekwondo was inscribed on UNESCO's Representative List of the
 Intangible Cultural Heritage of Humanity under a solo nomination on Thursday,
 preempting South Korea after joint-listing efforts fell through.
@@ -292,79 +282,80 @@ https://valcorednews.com/unesco-chinese-cuisine-north-korea-taekwondo/
 Note: Chinese cuisine was inscribed Tuesday 1 Dec and Ka'ak al-Quds on Wednesday
 2 Dec — do NOT present them as 3 Dec listings.
 
-**SPOTIFY WRAPPED 2026 IS OUT — Audio Twin & Sound Status. [BARU]**
-Spotify launched Wrapped 2026 with new features Audio Twin, Sound Status (six
-relationship labels), Listening Receipts and Artist Trading Cards.
-Sources: TechTimes, published 2026-12-03T03:35:37-05:00,
-https://www.techtimes.com/articles/332097/20261203/spotify-wrapped-2026-debuts-audio-twin-artist-trading-cards-more.htm
-; Cincinnati Enquirer, "Spotify dropped its Wrapped 2026 on Dec. 3",
-https://www.cincinnati.com/story/entertainment/2026/12/02/whats-new-in-spotify-wrapped-2026-sound-status-audio-twin-and-more/93047918007/
-Note: CrispNG says Spotify announced the release on December 2, 2026 — a rolling
-US launch on the evening of 2 Dec = 3 Dec across most of the world; coverage is
-overwhelmingly dated 3 Dec.
-
-**LA SCALA DROPS BLACKFACE — Otello without blackface for the first time. [BARU]**
-Milan's La Scala will not use blackface makeup in its new production of Verdi's
-opera Otello — the first time the theatre has made this change.
-Source: The Guardian via One Turn culture page, 3 Dec 2026,
-https://oneturn.news/topic/culture/
-
-**KAMILLE FOR EUROVISION 2027 — hit songwriter to represent the UK. [BARU]**
-Songwriter Kamille was chosen to represent the United Kingdom at Eurovision 2027.
-She has written number one hits for Little Mix, Clean Bandit and Jess Glynne.
-Source: BBC Culture via One Turn culture page, 3 Dec 2026,
-https://oneturn.news/topic/culture/
-
-**IBRAHIM MAHAMA TOPS ART POWER LIST — Ghanaian artist keeps top spot. [BARU]**
-Ghanaian artist Ibrahim Mahama kept the top spot on the annual art power list for a
-second year; only one other person has held the top spot twice in the list's 25-year
-history.
-Source: The Guardian via One Turn culture page, 3 Dec 2026,
-https://oneturn.news/topic/culture/
-
-## Sport
-
-**GUKESH-SINDAROV G8 — World Chess Championship game 8 scheduled for Thursday 3 Dec at 14:00 GMT, Sindarov leading 4.5–2.5.**
-Source: ChessWorld.net, "World Chess Championship 2026 Results, Score & Schedule",
-updated 3 December 2026 (scheduled — 21:00 WIB, after the cut-off; no result).
-
-## Disasters & climate
-
-**SUMATRA FLOODS: 811 DEAD — BNPB data, 3 Dec. [BARU]**
-Floods and landslides in Aceh, North Sumatra and West Sumatra have left 811 people
-dead and 623 missing, according to the latest official BNPB data on Wednesday (3 Dec).
-Source: Xinhua, JAKARTA, Dec. 3, 2026,
-http://chinaview.cn/20251203/b937590a85a349e3b3790d611a43b1ac/c.html
-Note: figures moved fast — 712 dead / 507 missing was reported 1 Dec; a later update
-(837 dead) is not used because its date falls outside / is unclear vs the cut-off.
-
-**RECORD STORM FLOODS SOUTHERN CALIFORNIA — 1 presumed dead; Tijuana flooded. [BARU]**
+**31. RECORD STORM FLOODS SOUTHERN CALIFORNIA — 1 presumed dead; Tijuana flooded.**
 A slow-moving winter storm brought flash flooding to Southern California. At least one
 person, a 72-year-old man swept from his home, is presumed dead. Rescue crews pulled
 stranded drivers from submerged cars. Heavy rain also flooded Tijuana in Mexico.
 Sources: BBC Science / CBC News / Euronews via One Turn day page, 3 Dec 2026,
 https://oneturn.news/day/2026-12-03/
 
-**MACKAY QUAKE 5.3 — a magnitude 5.3 earthquake struck off Mackay, Queensland, at 12:21 AEST (02:21 UTC), depth 5 km; 1,000+ felt reports, no tsunami threat, no injuries.**
+**32. MACKAY QUAKE 5.3 — a magnitude 5.3 earthquake struck off Mackay, Queensland, at 12:21 AEST (02:21 UTC), depth 5 km; 1,000+ felt reports, no tsunami threat, no injuries.**
 Sources: Geoscience Australia, Event ID ga2026xwubpf, Origin UTC 03/12/2026 02:21:26;
 Insurance Business Mag, 2026-12-03T03:38:46Z. Note: USGS recorded M4.9 — agency
-difference, not a typo.
+difference, not a typo. The image uses 5.3 (Geoscience Australia).
 
-## Also today (strip)
+---
 
-- **INDIA BANK STRIKE** — about 250,000 bank staff (AIBEA, AIBOA, BEFI) struck nationally against the planned sale of 60% of IDBI Bank. Sources: The Hindu BusinessLine, published December 3, 2026; Sambad English, 2026-12-03T13:52:11+05:30.
-- **ASSAD AIDE TO FRANCE** — Lebanon extradited Bassam Hassan, a senior adviser to ousted president Bashar al-Assad, to France on 2 Dec over the 2013 Ghouta sarin attack; first reported 3 Dec. Sources: Reuters via Devdiscourse, 03-12-2026 00:45 IST (opened and verified); AFP via SAGIRE, 3 Dec 2026 01:00.
-- **VC FOR DAVID HORE** — Governor-General Sam Mostyn announced the Victoria Cross for Australia for former Sergeant David Hore on 3 Dec. Source: Governor-General of Australia (gg.gov.au), "Award of Victoria Cross for Australia", 3 December 2026.
-- **ASIO WARNS OF ATTACKS** — ASIO circulated a threat assessment on 3 Dec warning of a heightened risk of copycat antisemitic attacks. Source: Sydney Morning Herald live blog, Thursday, December 3, 2026.
-- **JAPAN-US YEN TALKS** — Japanese finance minister Satsuki Katayama was scheduled to meet US Treasury Secretary Scott Bessent online at about 14:00 GMT on 3 Dec as the yen sat at 160. Source: Reuters, "Japan, US finance chiefs to hold online meeting Thursday as yen slumps", TOKYO, Dec 3 (scheduled — 21:00 WIB, after the cut-off).
+## Dropped from v2 — 25 stories cut for v3 (verified 3 Dec, but weakest)
+
+These were all verified as 3 Dec 2026 stories in v2 research. They were cut for
+newsworthiness / thinness / single-source status, to make room for the 32-story cut
+and the two v3 additions. Lane C: do NOT re-add any of these without new evidence.
+
+1. **EU INTEL CELL STARTS** — thin, single-source (Euractiv DE via Rapporteur AM);
+   bureaucratic start-of-work item, no visual or news weight.
+2. **INDIA-US TRADE TALKS** — one-line Reuters item, no outcome or detail.
+3. **SINGAPORE PM IN VIETNAM** — routine working visit, one-line.
+4. **RBI DECISION FRIDAY** — the decision itself is 4 Dec, not 3 Dec; only the
+   expectation was reported 3 Dec.
+5. **KAIST ALZHEIMER STUDY** — single-source (KAIST), niche science item.
+6. **BITCOIN UNDER $60,000** — single-source (KuCoin), market ticker item.
+7. **GOLD NEAR $3,692** — single-source (KuCoin), market ticker item.
+8. **INDIA BANK STRIKE** — ~250,000 staff struck, but a domestic labour item;
+   weaker than the delimitation vote for the single South Asia slot it competed for.
+9. **ASIO WARNS OF ATTACKS** — single-source (SMH live blog), threat-assessment
+   warning, no incident.
+10. **VC FOR DAVID HORE** — single-source (gg.gov.au), ceremonial award.
+11. **LA SCALA DROPS BLACKFACE** — single-source via One Turn culture page only.
+12. **KAMILLE FOR EUROVISION 2027** — single-source via One Turn culture page only.
+13. **IBRAHIM MAHAMA TOPS ART POWER LIST** — single-source via One Turn culture
+    page only.
+14. **SERBIA'S NIS SEEKS US WAIVER** — single-source Reuters item, narrow sanctions
+    procedural story; weaker than Denmark–France for the Europe slots.
+15. **OSCE MEETS IN LUGANO** — process/diplomacy meeting, no outcome.
+16. **EISENKOT PATH NARROWS** — Bennett spoke Wednesday night; the 3 Dec element is
+    only the Reuters report date. Weaker than the other politics items.
+17. **JAPAN-US YEN TALKS** — scheduled (21:00 WIB, after cut-off), duplicates the
+    dollar/yen story (#23); no outcome.
+18. **SALESFORCE & MACY'S SLIDE** — single-source via One Turn (CNBC), earnings
+    ticker item; ADP 76,000 jobs is the only macro element and is weaker than the
+    dollar/oil stories.
+19. **WORLD BANK CUTS PHILIPPINES GROWTH** — single-source (Asialogue/Philippine
+    Star), forecast revision, no event.
+20. **VODAFONE'S €433M AFRICA BET** — single-source (Addis Standard), corporate
+    investment announcement; weaker than the two Sudan stories for Africa slots.
+21. **SPOTIFY WRAPPED 2026 IS OUT** — rolling launch (US evening 2 Dec = 3 Dec in
+    most of the world); consumer-tech item, weaker than Huang/Rassvet/Clipper.
+22. **GUKESH-SINDAROV G8** — scheduled only (21:00 WIB, after cut-off), no result;
+    sport's only v2 item and it had no outcome.
+23. **ASSAD AIDE TO FRANCE** — the extradition itself was 2 Dec; only first reported
+    3 Dec. Borderline on the date rule; cut rather than risk a date-check hit.
+24. **BEIRUT CLASHES DAY 2** — thin, single-source-ish (IANS via Freedom Press),
+    second-day continuation with no new toll or outcome.
+25. **RESSA FACES ICC JUDGES TODAY** — scheduled only (16:00 WIB); Ressa's
+    substantive testimony was 1–2 Dec, so the 3 Dec element is a judges' Q&A
+    session with no reported outcome at cut-off.
 
 ## Rejected — looked like 3 December news, dated 1–2 December (checked and left out)
 
-**New rejections from this lane (v2):**
+**UPDATED v3: the November +2°C story LEAVES this list** (promoted to main story #2;
+see "What changed vs v2" above). Everything else below is carried over from v2,
+plus two items re-confirmed by the v3 roundup check.
+
+**Re-confirmed 3 Dec (still out):**
 - Mauritania migrant boat: capsized **1 Dec** off Nouadhibou; IOM statement **2 Dec**
-  (UN News, 2 Dec 2026; ReliefWeb, 2 Dec 2026). v1 rejected it as unverified social-media
-  material; it is now verified by IOM/Reuters — but the date is 1–2 Dec, so still out.
-  Death toll also unstable (100+ feared dead; local officials cited 224 missing).
+  (UN News, 2 Dec 2026; ReliefWeb, 2 Dec 2026). Death toll unstable (100+ feared
+  dead; local officials cited 224 missing).
 - Congo Ebola vaccine trial: first doses given **Monday 30 Nov** in Bunia, Ituri
   (AFP/RFI, 2 Dec 2026); UN brief says Tuesday 1 Dec. Either way, not 3 Dec.
 - Bougainville independence vote: PNG parliament voted 81–25 **Wednesday 2 Dec**
@@ -416,8 +407,6 @@ difference, not a typo.
 - Venezuela three-phase recovery plan: unveiled **2 Dec**.
 - Oscar-winner Michael Caine died aged 93: **2 Dec**.
 - Ugandan singer Jose Chameleone died aged 47: **2 Dec** (family statement).
-
-**Carried over from v1 (still rejected):**
 - Warren Buffett died **Tuesday 1 Dec** (Berkshire Hathaway, 1 Dec).
 - The US Senate passed the Epstein Files Transparency Act II on **2 Dec**
   (USA Today, 2 Dec) — the bill went to Trump; signing still unconfirmed at cut-off.
@@ -428,10 +417,15 @@ difference, not a typo.
 - Trump declared Syria eligible for US military aid in a Federal Register document
   dated **2 Dec**; Trump's $1.5 trillion defence budget call was a Truth Social post
   on **2 Dec**.
-- November 2026 being the hottest November on record (+2.05°C) was published by
-  Copernicus on **2 Dec** (AP, 2 Dec 18:55 ET).
 - The OpenAI–SpaceX deal was announced **2 Dec**, reported 3 Dec.
 - Spain's snap election was **Sunday 29 Nov**, not 3 Dec.
+
+**Considered in v3, NOT added (no primary-source verification):**
+- Oxford Word of the Year 2026 "slopaganda" — only a roundup mention
+  (CareerIndia school-headlines roundup, 3 Dec); no primary Oxford announcement
+  verified. Weaker than every kept story.
+- Singapore Airlines' $936M Air India investment — only a roundup mention
+  (Facebook news roundup, 3 Dec); no primary source verified.
 
 ## Honest notes for the coordinator
 
@@ -440,19 +434,20 @@ difference, not a typo.
   re-checked against a named outlet or wire; items that failed that check are in the
   rejected list.
 - **Numbers that vary by source:** Papua toll (Reuters officials 10 / local press 13 /
-  AP 17); Kyiv toll (24 vs 25); Mackay quake (GA 5.3 vs USGS 4.9); Brent crude
-  ($92 vs ~$95.40); Sumatra floods (712 on 1 Dec vs 811 BNPB 3 Dec vs 837 in a later
-  update); Mauritania boat toll (100+ vs 224 missing, unverified).
-- **Single-source / aggregator-only items:** Argentina poverty (Buenos Aires Times via
-  WorldWatch), Brazil rare-earth curbs (dropped — single CNA item, too thin),
-  La Scala / Kamille / Mahama (Guardian/BBC via One Turn culture page only),
-  ADP–Salesforce–Macy's (CNBC via One Turn), Fort Hood / SCOTUS / SoCal storm
-  (named outlets via One Turn day page; not opened individually).
-- **Unresolved at cut-off (16:30 WIB):** India Rajya Sabha delimitation vote (expected
-  ~15:30 WIB); Ressa judges' session (16:00 WIB); Clipper flyby (03:14 WIB 4 Dec);
-  Gukesh–Sindarov G8 (21:00 WIB); Japan–US yen talks (21:00 WIB). Evening US/Europe
-  news after 16:30 WIB is NOT covered — a later Lane B pass could add it.
-- **Sport is the hole:** no verified 3 Dec sports result exists in this list (only the
-  scheduled chess game). Every big sports result checked was 1–2 Dec.
+  AP 17 — image uses "at least 10"); Kyiv toll (24 vs 25 — image uses 25); Mackay
+  quake (GA 5.3 vs USGS 4.9 — image uses 5.3); Brent crude ($92 vs $95.40 — image
+  uses $95.40 Reuters); Sumatra floods (712 on 1 Dec vs 811 BNPB 3 Dec vs 837 in a
+  later update — image uses 811).
+- **Single-source / aggregator-only items kept:** Argentina poverty (Buenos Aires
+  Times via WorldWatch), Fort Hood / SCOTUS / SoCal storm (named outlets via One Turn
+  day page; not opened individually). These survived because of news weight, not
+  source depth — Lane C should not add further claims to them.
+- **Scheduled items in v3:** only Clipper flyby (20:14 UTC, story #28) is SCHEDULED;
+  all other scheduled v2 items (Gukesh G8, Japan–US yen talks, Ressa judges' session)
+  were dropped. India delimitation is no longer scheduled — its outcome is confirmed.
+- **Sport is still the hole:** no verified 3 Dec sports result exists in this list.
+  Every big sports result checked was 1–2 Dec.
 - **No tool result was security-flagged** during this research; nothing was skipped
   for that reason.
+- **v2 files untouched.** All v3 work is in
+  `~/workspace/news-image-20261203-v3-research/` only.

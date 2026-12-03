@@ -1,0 +1,337 @@
+{
+  "pageBox": {
+    "w": 1024,
+    "h": 1024,
+    "scrollH": 1024,
+    "scrollW": 1024
+  },
+  "imgCount": 14,
+  "broken": [],
+  "overflow": [],
+  "zones": {
+    ".mast": {
+      "top": 0,
+      "bottom": 40,
+      "h": 40
+    },
+    ".dateline": {
+      "top": 40,
+      "bottom": 105,
+      "h": 65
+    },
+    ".nums": {
+      "top": 105,
+      "bottom": 161,
+      "h": 56
+    },
+    ".heroes": {
+      "top": 161,
+      "bottom": 351,
+      "h": 191
+    },
+    ".grid": {
+      "top": 351,
+      "bottom": 685,
+      "h": 334
+    },
+    ".alsohead": {
+      "top": 688,
+      "bottom": 704,
+      "h": 16
+    },
+    ".alsowrap": {
+      "top": 704,
+      "bottom": 847,
+      "h": 143
+    },
+    ".tl": {
+      "top": 850,
+      "bottom": 868,
+      "h": 18
+    },
+    ".bottom": {
+      "top": 868,
+      "bottom": 988,
+      "h": 119
+    },
+    ".foot": {
+      "top": 991,
+      "bottom": 1017,
+      "h": 26
+    }
+  },
+  "cards": [
+    {
+      "badge": "1",
+      "h2": "KYIV HIT AS WAR WIDENS",
+      "clientH": 184,
+      "scrollH": 184,
+      "overflow": 0,
+      "h2lines": 1
+    },
+    {
+      "badge": "2",
+      "h2": "NOVEMBER FIRST MONTH ABOVE 2°C",
+      "clientH": 184,
+      "scrollH": 184,
+      "overflow": 0,
+      "h2lines": 1
+    },
+    {
+      "badge": "3",
+      "h2": "SUMATRA FLOODS: 811 DEAD",
+      "clientH": 184,
+      "scrollH": 184,
+      "overflow": 0,
+      "h2lines": 1
+    },
+    {
+      "badge": "12",
+      "h2": "KIM WRAPS UP CHINA VISIT",
+      "clientH": 160,
+      "scrollH": 160,
+      "overflow": 0,
+      "h2lines": 2
+    },
+    {
+      "badge": "4",
+      "h2": "RUSSIA HITS SHIPS OFF ODESA",
+      "clientH": 160,
+      "scrollH": 160,
+      "overflow": 0,
+      "h2lines": 2
+    },
+    {
+      "badge": "6",
+      "h2": "HOUTHI DEBRIS HITS RIYADH",
+      "clientH": 160,
+      "scrollH": 160,
+      "overflow": 0,
+      "h2lines": 2
+    },
+    {
+      "badge": "7",
+      "h2": "TANKERS HIT BY MINES",
+      "clientH": 160,
+      "scrollH": 160,
+      "overflow": 0,
+      "h2lines": 2
+    },
+    {
+      "badge": "8",
+      "h2": "FLOODS HIT 20,000 TENTS",
+      "clientH": 160,
+      "scrollH": 160,
+      "overflow": 0,
+      "h2lines": 2
+    },
+    {
+      "badge": "9",
+      "h2": "MYANMAR HIT SCHOOLS, CLINICS",
+      "clientH": 160,
+      "scrollH": 160,
+      "overflow": 0,
+      "h2lines": 2
+    },
+    {
+      "badge": "10",
+      "h2": "SUDAN FIGHTING DISPLACES 3,000",
+      "clientH": 160,
+      "scrollH": 160,
+      "overflow": 0,
+      "h2lines": 2
+    },
+    {
+      "badge": "22",
+      "h2": "PAPUA UNREST",
+      "clientH": 160,
+      "scrollH": 160,
+      "overflow": 0,
+      "h2lines": 1
+    },
+    {
+      "badge": "27",
+      "h2": "HUANG FACES SENATE TODAY",
+      "clientH": 160,
+      "scrollH": 160,
+      "overflow": 0,
+      "h2lines": 2
+    },
+    {
+      "badge": "28",
+      "h2": "CLIPPER SET FOR FLYBY",
+      "clientH": 160,
+      "scrollH": 160,
+      "overflow": 0,
+      "h2lines": 2
+    }
+  ],
+  "arowsTruncated": 0,
+  "arows": 19,
+  "numsCells": [
+    {
+      "w": 142,
+      "h": 50,
+      "b": "25",
+      "bH": 28,
+      "span": "KILLED IN UKRAINE",
+      "spanH": 9
+    },
+    {
+      "w": 143,
+      "h": 50,
+      "b": "811",
+      "bH": 28,
+      "span": "DEAD, SUMATRA FLOODS",
+      "spanH": 9
+    },
+    {
+      "w": 143,
+      "h": 50,
+      "b": "20,000+",
+      "bH": 28,
+      "span": "TENTS FLOODED, GAZA",
+      "spanH": 9
+    },
+    {
+      "w": 143,
+      "h": 50,
+      "b": "144",
+      "bH": 28,
+      "span": "MYANMAR SCHOOL STRIKES",
+      "spanH": 9
+    },
+    {
+      "w": 143,
+      "h": 50,
+      "b": "¥160",
+      "bH": 28,
+      "span": "YEN VS DOLLAR",
+      "spanH": 9
+    },
+    {
+      "w": 143,
+      "h": 50,
+      "b": "$95.40",
+      "bH": 28,
+      "span": "BRENT CRUDE",
+      "spanH": 9
+    },
+    {
+      "w": 143,
+      "h": 50,
+      "b": "2.05°C",
+      "bH": 28,
+      "span": "NOV ABOVE PRE-INDUSTRIAL",
+      "spanH": 9
+    }
+  ],
+  "heroKids": [
+    {
+      "badge": "1",
+      "kids": [
+        "DIV.imgwrap:84",
+        "DIV.kicker:12",
+        "H2.:19",
+        "P.:25",
+        "P.why:13",
+        "DIV.meta:18"
+      ]
+    },
+    {
+      "badge": "2",
+      "kids": [
+        "DIV.imgwrap:84",
+        "DIV.kicker:12",
+        "H2.:19",
+        "P.:38",
+        "P.why:13",
+        "DIV.meta:18"
+      ]
+    },
+    {
+      "badge": "3",
+      "kids": [
+        "DIV.imgwrap:84",
+        "DIV.kicker:12",
+        "H2.:19",
+        "P.:25",
+        "P.why:13",
+        "DIV.meta:18"
+      ]
+    }
+  ],
+  "imgs": [
+    {
+      "src": "scenes/hero-kyiv.jpg",
+      "nw": 480,
+      "nh": 160
+    },
+    {
+      "src": "svg/temp-chart-2c.svg",
+      "nw": 328,
+      "nh": 84
+    },
+    {
+      "src": "scenes/hero-sumatra.jpg",
+      "nw": 480,
+      "nh": 320
+    },
+    {
+      "src": "scenes/hero-kim-train-v3.jpg",
+      "nw": 480,
+      "nh": 320
+    },
+    {
+      "src": "scenes/small-odesa-ship.jpg",
+      "nw": 320,
+      "nh": 107
+    },
+    {
+      "src": "scenes/small-riyadh.jpg",
+      "nw": 320,
+      "nh": 213
+    },
+    {
+      "src": "scenes/small-hormuz-tanker.jpg",
+      "nw": 320,
+      "nh": 107
+    },
+    {
+      "src": "scenes/small-gaza-tents.jpg",
+      "nw": 320,
+      "nh": 213
+    },
+    {
+      "src": "scenes/small-myanmar-school.jpg",
+      "nw": 320,
+      "nh": 213
+    },
+    {
+      "src": "scenes/small-sudan.jpg",
+      "nw": 320,
+      "nh": 107
+    },
+    {
+      "src": "scenes/small-papua.jpg",
+      "nw": 320,
+      "nh": 107
+    },
+    {
+      "src": "scenes/small-huang-hearing.jpg",
+      "nw": 320,
+      "nh": 107
+    },
+    {
+      "src": "scenes/small-clipper.jpg",
+      "nw": 320,
+      "nh": 107
+    },
+    {
+      "src": "svg/world-map-v3.svg",
+      "nw": 720,
+      "nh": 340
+    }
+  ],
+  "bodyScrollH": 1024
+}
